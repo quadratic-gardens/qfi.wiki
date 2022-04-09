@@ -2,8 +2,8 @@
 
 Frontend will be deployed to public web per each development stage.
 
-* `main` branch: qfi-staging.vercel.app
-* `dev` branch: qfi-dev.vercel.app
+* `main` branch: https://qfi-staging.vercel.app
+* `dev` branch: https://qfi-dev.vercel.app
 
 _Note: It is yet inactive and will activated when V0.0.2 released._
 
